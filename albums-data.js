@@ -3,6 +3,71 @@
 
 const ALBUMS = [
   {
+    "id": "album-mx2vinse",
+    "title": "Reservoir Sessions",
+    "artist": "줄리안 라지",
+    "artistKo": "줄리안 라지",
+    "artistEn": "Julian Lage",
+    "addedAt": "2026-11-30T06:14:58.286Z",
+    "year": "2026",
+    "format": "Vinyl",
+    "genre": "재즈",
+    "genres": [
+      "재즈"
+    ],
+    "country": "",
+    "coverImage": "covers/download-1.jpg",
+    "recommendedTracks": [],
+    "tracklist": [
+      "A1. After All",
+      "A2. Love Is A Many Splendored Thing",
+      "A3. Chop Shop",
+      "B1. Borrowed Light",
+      "B2. The Builders",
+      "B3. The Star-Crossed Lovers"
+    ],
+    "description": "",
+    "descriptionEn": "",
+    "weeklyReason": "",
+    "weeklyReasonEn": "",
+    "weeklyHistory": [],
+    "isWeekly": false
+  },
+  {
+    "id": "album-mx2v4ind",
+    "title": "KYOMI",
+    "artist": "XXX",
+    "artistKo": "XXX",
+    "artistEn": "XXX",
+    "addedAt": "2026-11-30T06:03:58.441Z",
+    "year": "2016",
+    "format": "Vinyl",
+    "genre": "한국음악",
+    "genres": [
+      "한국음악"
+    ],
+    "country": "한국",
+    "coverImage": "covers/album-mx2v4ind.jpg",
+    "recommendedTracks": [
+      "B3. 승무원"
+    ],
+    "tracklist": [
+      "A1. Liquor",
+      "A2. 우물정자",
+      "A3. 교미",
+      "A4. Too High",
+      "B1. Pass",
+      "B2. Dior Homme",
+      "B3. 승무원"
+    ],
+    "description": "",
+    "descriptionEn": "",
+    "weeklyReason": "",
+    "weeklyReasonEn": "",
+    "weeklyHistory": [],
+    "isWeekly": false
+  },
+  {
     "id": "album-mwslmfzs",
     "title": "Grand Theft Auto VI: The Album",
     "artist": "여러 아티스트",
