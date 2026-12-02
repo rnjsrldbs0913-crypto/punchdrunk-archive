@@ -442,7 +442,11 @@ const COVER_IMAGES = [
   "covers/album-mwsljrpr.jpg",
   "covers/album-mwslhnxg.jpg",
   "covers/album-mx2v4ind.jpg",
-  "covers/download-1.jpg"
+  "covers/download-1.jpg",
+  "covers/album-mx5mmif8.jpg",
+  "covers/album-mx5n7sf3.jpg",
+  "covers/album-mx5n73h0.jpg",
+  "covers/album-mx5n61og.jpg"
 ];
 
 window.PD_COVERS = COVER_IMAGES;
