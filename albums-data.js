@@ -3,6 +3,134 @@
 
 const ALBUMS = [
   {
+    "id": "album-mxdvnprn",
+    "title": "Reflection of",
+    "artist": "넬",
+    "artistKo": "넬",
+    "artistEn": "Nell",
+    "addedAt": "2026-12-07T23:04:22.067Z",
+    "year": "2001",
+    "format": "Vinyl",
+    "genre": "한국음악",
+    "genres": [
+      "한국음악"
+    ],
+    "country": "한국",
+    "coverImage": "covers/artworks-000114302558-99zw16-t1080x1080.jpg",
+    "recommendedTracks": [
+      "A2. 믿어선 안될 말",
+      "A3. 어차피 그런 거",
+      "B1. 쓰레기"
+    ],
+    "tracklist": [
+      "A1. Take Me With",
+      "A2. 믿어선 안될 말",
+      "A3. 어차피 그런 거",
+      "B1. 쓰레기",
+      "B2. 넌",
+      "B3. 두번째",
+      "C1. 길들임",
+      "C2. 그런기억",
+      "D1. Eden",
+      "D2. 4"
+    ],
+    "description": "",
+    "descriptionEn": "",
+    "weeklyReason": "",
+    "weeklyReasonEn": "",
+    "weeklyHistory": [],
+    "isWeekly": false
+  },
+  {
+    "id": "album-mxdvm0og",
+    "title": "Cenário",
+    "artist": "플로필즈",
+    "artistKo": "플로필즈",
+    "artistEn": "FloFilz",
+    "addedAt": "2026-12-07T23:03:02.896Z",
+    "year": "2016",
+    "format": "Vinyl",
+    "genre": "힙합",
+    "genres": [
+      "힙합"
+    ],
+    "country": "",
+    "coverImage": "covers/album-mxdvm0og.jpg",
+    "recommendedTracks": [
+      "A3. Twosome",
+      "A6. Dulce",
+      "B2. Taxi Bossa",
+      "B6. Bairro Alto"
+    ],
+    "tracklist": [
+      "A1. Intro Azul (feat. Olivia Wendlandt)",
+      "A2. Sesta",
+      "A3. Twosome",
+      "A4. Cabaceira",
+      "A5. Escuro (Interlude)",
+      "A6. Dulce",
+      "A7. Tilezeit",
+      "A8. Passagem",
+      "B1. Jooly",
+      "B2. Taxi Bossa",
+      "B3. Brilhante (Interlude)",
+      "B4. Jazzchains",
+      "B5. Ruamarelo",
+      "B6. Bairro Alto",
+      "B7. Nuvem (feat. Olivia Wendlandt)",
+      "B8. Last Pastel"
+    ],
+    "description": "",
+    "descriptionEn": "",
+    "weeklyReason": "",
+    "weeklyReasonEn": "",
+    "weeklyHistory": [],
+    "isWeekly": false
+  },
+  {
+    "id": "album-mxdvi43b",
+    "title": "Lightworks",
+    "artist": "섬머 손즈 & C.태핀",
+    "artistKo": "섬머 손즈 & C.태핀",
+    "artistEn": "Summers Sons & C.Tappin",
+    "addedAt": "2026-12-07T23:00:00.696Z",
+    "year": "2026",
+    "format": "Vinyl",
+    "genre": "힙합",
+    "genres": [
+      "힙합"
+    ],
+    "country": "",
+    "coverImage": "covers/album-mxdvi43b.jpg",
+    "recommendedTracks": [
+      "A2. Know Better",
+      "A3. Mother's Love",
+      "A7. Too Much",
+      "B1. The Boogie"
+    ],
+    "tracklist": [
+      "A1. Balance",
+      "A2. Know Better",
+      "A3. Mother's Love",
+      "A4. Rotate",
+      "A5. Seasons",
+      "A6. Guide My Steps",
+      "A7. Too Much",
+      "B1. The Boogie",
+      "B2. Hypnotised",
+      "B3. How It Goes",
+      "B4. Lightworks Interlude",
+      "B5. Bonds Like These",
+      "B6. Take It Back"
+    ],
+    "description": "",
+    "descriptionEn": "",
+    "weeklyReason": "",
+    "weeklyReasonEn": "",
+    "weeklyHistory": [],
+    "isWeekly": false
+  },
+  {
     "id": "album-mx5n7sf3",
     "title": "2 MANY HOMES 4 1 KID",
     "artist": "저스디스",
