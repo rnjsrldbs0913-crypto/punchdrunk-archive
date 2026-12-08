@@ -3,6 +3,85 @@
 
 const ALBUMS = [
   {
+    "id": "album-mxdxkgp7",
+    "title": "Lahai",
+    "artist": "Sampha",
+    "artistKo": "Sampha",
+    "artistEn": "Sampha",
+    "addedAt": "2026-12-07T23:57:49.580Z",
+    "year": "2023",
+    "format": "Vinyl",
+    "genre": "일렉트로닉",
+    "genres": [
+      "일렉트로닉"
+    ],
+    "country": "",
+    "coverImage": "covers/album-mxdxkgp7.jpg",
+    "recommendedTracks": [
+      "A3. Dancing Circles",
+      "A4. Suspended",
+      "A5. Satellite Business",
+      "B2. Only",
+      "B5. Evidence"
+    ],
+    "tracklist": [
+      "A1. Stereo Colour Cloud (Shaman's Dream)",
+      "A2. Spirit 2.0",
+      "A3. Dancing Circles",
+      "A4. Suspended",
+      "A5. Satellite Business",
+      "A6. Jonathan L. Seagull",
+      "B1. Inclination Compass (Tenderness)",
+      "B2. Only",
+      "B3. Time Piece",
+      "B4. Can't Go Back",
+      "B5. Evidence",
+      "B6. Wave Therapy",
+      "B7. What If You Hypnotise Me?",
+      "B8. Rose Tint"
+    ],
+    "description": "",
+    "descriptionEn": "",
+    "weeklyReason": "",
+    "weeklyReasonEn": "",
+    "weeklyHistory": [],
+    "isWeekly": false
+  },
+  {
+    "id": "album-mxdxiv2g",
+    "title": "Blue Latin",
+    "artist": "Gerardo Frisina",
+    "artistKo": "Gerardo Frisina",
+    "artistEn": "Gerardo Frisina",
+    "addedAt": "2026-12-07T23:56:34.888Z",
+    "year": "2017",
+    "format": "Vinyl",
+    "genre": "재즈",
+    "genres": [
+      "재즈"
+    ],
+    "country": "",
+    "coverImage": "covers/album-mxdxiv2g.jpg",
+    "recommendedTracks": [
+      "A1. Blue Latin",
+      "A2. Naquela Base"
+    ],
+    "tracklist": [
+      "A1. Blue Latin",
+      "A2. Naquela Base",
+      "A3. Mulata",
+      "B1. Incanto",
+      "B2. Baracoa",
+      "B3. Olympia (Part II)"
+    ],
+    "description": "",
+    "descriptionEn": "",
+    "weeklyReason": "",
+    "weeklyReasonEn": "",
+    "weeklyHistory": [],
+    "isWeekly": false
+  },
+  {
     "id": "album-mxdvnprn",
     "title": "Reflection of",
     "artist": "넬",
